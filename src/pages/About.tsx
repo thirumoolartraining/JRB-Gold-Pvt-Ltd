@@ -33,7 +33,7 @@ const About = () => {
         <div className="grid md:grid-cols-2 gap-8 items-center">
           <div>
             <p className="mb-4 text-lg">
-              Founded in 2016, JRB Gold has grown from a small family-owned business to a trusted name in fine jewelry.
+              Founded in 2024, JRB Gold has grown from a small family-owned business to a trusted name in fine jewelry.
               Our commitment to quality and craftsmanship has been the cornerstone of our success.
             </p>
             <p className="mb-6">
@@ -69,25 +69,25 @@ const About = () => {
 
           {[
             {
-              year: '2016',
+              year: '2024',
               title: 'Humble Beginnings',
               description: 'Started as a small family business with a single store',
               icon: <Info className="w-6 h-6 text-yellow-500" />
             },
             {
-              year: '2018',
+              year: '2025',
               title: 'First Milestone',
               description: 'Opened our flagship store and introduced hallmarking',
               icon: <Briefcase className="w-6 h-6 text-yellow-500" />
             },
             {
-              year: '2020',
+              year: '2026',
               title: 'Digital Expansion',
               description: 'Launched online store and digital gold services',
               icon: <TrendingUp className="w-6 h-6 text-yellow-500" />
             },
             {
-              year: '2024',
+              year: '2028',
               title: 'Industry Leader',
               description: 'Recognized as a trusted premium jewelry brand',
               icon: <Award className="w-6 h-6 text-yellow-500" />
@@ -212,9 +212,9 @@ const About = () => {
 
         <div className="grid md:grid-cols-2 gap-12 items-center">
           <div className="space-y-6">
-            <h3 className="text-2xl font-playfair font-semibold text-gray-900">Three Generations of Excellence</h3>
+            <h3 className="text-2xl font-playfair font-semibold text-gray-900">Commitment to Excellence</h3>
             <p className="text-gray-600 leading-relaxed">
-              Since our founding in 1985, JRB Gold has been a family-owned business dedicated to the art of fine jewelry making.
+              Since our founding in 2024, JRB Gold has been a family-owned business dedicated to the art of fine jewelry making.
               What began as a small workshop has grown into a trusted name in the industry, known for our commitment to quality and craftsmanship.
             </p>
             <p className="text-gray-600 leading-relaxed">
@@ -223,8 +223,8 @@ const About = () => {
             </p>
             <div className="grid grid-cols-2 gap-4 mt-8">
               <div className="bg-white p-4 rounded-lg shadow-sm border border-gray-100">
-                <div className="text-3xl font-bold text-yellow-600">35+</div>
-                <div className="text-gray-600">Years of Excellence</div>
+                <div className="text-3xl font-bold text-yellow-600">New</div>
+                <div className="text-gray-600">Establishment</div>
               </div>
               <div className="bg-white p-4 rounded-lg shadow-sm border border-gray-100">
                 <div className="text-3xl font-bold text-yellow-600">50K+</div>
@@ -300,11 +300,11 @@ const About = () => {
     }
   };
   const milestones = [
-    { year: '2016', title: 'Founded', description: 'JRB Gold established as family jewelry business' },
-    { year: '2018', title: 'Expansion', description: 'Opened flagship store and introduced certified hallmarking' },
-    { year: '2020', title: 'Innovation', description: 'Launched gold savings schemes and digital services' },
-    { year: '2022', title: 'Digital Growth', description: 'E-commerce platform and online gold investments' },
-    { year: '2024', title: 'Industry Leader', description: 'Recognized as trusted premium jewelry brand' },
+    { year: '2024', title: 'Founded', description: 'JRB Gold established as family jewelry business' },
+    { year: '2025', title: 'Expansion', description: 'Opened flagship store and introduced certified hallmarking' },
+    { year: '2026', title: 'Innovation', description: 'Launched gold savings schemes and digital services' },
+    { year: '2027', title: 'Digital Growth', description: 'E-commerce platform and online gold investments' },
+    { year: '2028', title: 'Industry Leader', description: 'Recognized as trusted premium jewelry brand' },
   ];
 
   const values = [
@@ -331,7 +331,7 @@ const About = () => {
   ];
 
   const achievements = [
-    { number: '8+', label: 'Years of Excellence' },
+    { number: 'Est. 2024', label: 'New Establishment' },
     { number: '50,000+', label: 'Happy Customers' },
     { number: '₹500Cr+', label: 'Gold Transacted' },
     { number: '99.8%', label: 'Customer Satisfaction' },
@@ -388,7 +388,7 @@ const About = () => {
                 Our Story
               </h1>
               <p className="text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-                Eight years of craftsmanship, trust, and innovation in the jewelry industry.
+                A new chapter of craftsmanship, trust, and innovation in the jewelry industry.
                 Built on the foundation of transparency, quality, and customer relationships that last generations.
               </p>
               <div className="divider-gold mt-8 max-w-24 mx-auto" />
@@ -420,7 +420,7 @@ const About = () => {
                 </h2>
                 <div className="space-y-4 text-muted-foreground leading-relaxed">
                   <p>
-                    Founded in 2016 by Joseph Ramki & Esa Beaula, JRB Gold began as a small family jewelry
+                    Founded in 2024 by Joseph Ramki & Esa Beaula, JRB Gold began as a small family jewelry
                     business with a simple mission: provide genuine, high-quality gold and silver
                     jewelry at fair prices with complete transparency.
                   </p>
@@ -452,8 +452,8 @@ const About = () => {
                   className="rounded-lg shadow-luxury w-full"
                 />
                 <div className="absolute -bottom-6 -right-6 bg-gradient-gold p-6 rounded-lg text-charcoal shadow-elevated">
-                  <div className="text-2xl font-bold mb-1">8+</div>
-                  <div className="text-sm font-medium">Years of Trust</div>
+                  <div className="text-2xl font-bold mb-1">Est. 2024</div>
+                  <div className="text-sm font-medium">New Legacy</div>
                 </div>
               </div>
             </div>

@@ -112,4 +112,4 @@ export const MAX_CART_ITEMS = 50;
 
 export const CURRENCY_SYMBOL = '₹';
 
-export const COMPANY_ESTABLISHED = 2016;
+export const COMPANY_ESTABLISHED = 2024;
