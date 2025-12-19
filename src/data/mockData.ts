@@ -122,24 +122,21 @@ export const testimonials: TestimonialData[] = [
     name: 'Priya Sharma',
     location: 'Chennai, Tamil Nadu',
     rating: 5,
-    comment: 'Excellent quality jewelry with transparent pricing. Very satisfied with my purchase!',
-    avatar: '/avatar-1.jpg'
+    comment: 'Excellent quality jewelry with transparent pricing. Very satisfied with my purchase!'
   },
   {
     id: 'test-002',
     name: 'Rajesh Kumar',
     location: 'Bangalore, Karnataka',
     rating: 5,
-    comment: 'Best gold rates in the market. Professional service and genuine products.',
-    avatar: '/avatar-2.jpg'
+    comment: 'Best gold rates in the market. Professional service and genuine products.'
   },
   {
     id: 'test-003',
     name: 'Meera Patel',
     location: 'Mumbai, Maharashtra',
     rating: 4,
-    comment: 'Beautiful designs and excellent craftsmanship. Highly recommended!',
-    avatar: '/avatar-3.jpg'
+    comment: 'Beautiful designs and excellent craftsmanship. Highly recommended!'
   }
 ];
 

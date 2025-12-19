@@ -80,7 +80,6 @@ export interface TestimonialData {
   location: string;
   rating: number;
   comment: string;
-  avatar?: string;
 }
 
 export interface ServiceFeature {
